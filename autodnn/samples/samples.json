@@ -1,0 +1,18 @@
+[
+ {
+  "key": "concrete",
+  "file": "concrete.csv",
+  "title": "Concrete strength",
+  "target": "strength",
+  "about": "1,030 concrete samples: what went into the mix, how long it cured, and the strength it reached.",
+  "source": "I-Cheng Yeh (1998), Concrete Compressive Strength, UCI Machine Learning Repository, CC BY 4.0"
+ },
+ {
+  "key": "abalone",
+  "file": "abalone.csv",
+  "title": "Abalone age",
+  "target": "rings",
+  "about": "4,177 shellfish, measured and weighed. The rings in the shell give their age.",
+  "source": "Nash et al. (1994), Abalone, UCI Machine Learning Repository, CC BY 4.0"
+ }
+]

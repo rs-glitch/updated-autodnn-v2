@@ -1,0 +1,3 @@
+PCA: the first two components hold 93% of the variation.
+rings: R² 0.630 (likely 0.589 to 0.675); split random; models {"net": 0.1, "smooth": 0.63, "boost": 0.13, "linear": 0.13}
+  largest mean |SHAP|: shucked_weight 2.5, whole_weight 2.26, shell_weight 1.39, height 0.439

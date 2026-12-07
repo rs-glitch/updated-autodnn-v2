@@ -1,0 +1,19 @@
+PCA: the first two components hold 66% of the variation.
+PM2.5: R² 0.963 (likely 0.955 to 0.970); split random; models {"net": 0.39, "smooth": 0.61}
+  largest mean |SHAP|: PM10 15.4, Air Quality 2.05, CO 0.337, Proximity_to_Industrial_Areas 0.247
+  note: PM10 carries 80% of the prediction. If it was worked out from PM2.5, or recorded after it, the score is overstated: leave it out and train again to check.
+  withheld: PM2.5_PM10_ratio (computed from PM2.5)
+NO2: R² 0.606 (likely 0.564 to 0.640); split random; models {"smooth": 0.23, "linear": 0.77}
+  largest mean |SHAP|: Air Quality 5.65, Humidity_squared 0.296, PM10 0.232, PM2.5 0.23
+  note: Air Quality carries 79% of the prediction. If it was worked out from NO2, or recorded after it, the score is overstated: leave it out and train again to check.
+  withheld: NO2_SO2_sum (computed from NO2)
+SO2: R² 0.539 (likely 0.474 to 0.595); split random; models {"linear": 1.0}
+  largest mean |SHAP|: Air Quality 3.87, CO 0.436, Humidity 0.294, Temperature_squared 0.272
+  note: Air Quality carries 69% of the prediction. If it was worked out from SO2, or recorded after it, the score is overstated: leave it out and train again to check.
+  withheld: NO2_SO2_sum (computed from SO2)
+Temperature: R² 0.550 (likely 0.502 to 0.595); split random; models {"linear": 1.0}
+  largest mean |SHAP|: Air Quality 4.02, NO2_SO2_sum 0.394, PM2.5 0.362, PM10 0.222
+  note: Air Quality carries 70% of the prediction. If it was worked out from Temperature, or recorded after it, the score is overstated: leave it out and train again to check.
+  withheld: Temperature_squared (computed from Temperature), Temp_x_Humidity (computed from Temperature)
+Air Quality: 94.8% right (likely 93.4% to 96.1%); split random; models {"net": 0.29, "smooth": 0.25, "boost": 0.46}
+  largest mean |SHAP|: CO 0.132, Proximity_to_Industrial_Areas 0.106, NO2_SO2_sum 0.0328, Population_Density 0.0174

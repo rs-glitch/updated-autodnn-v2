@@ -1,0 +1,5 @@
+abalone: Standard effort, scored on rows held back from training, averaged over 3 splits.
+
+        seconds  test_r2  test_rmse  test_mae  baseline_r2  baseline_rmse  baseline_mae
+target                                                                                 
+rings    7.1469   0.6281     1.9511    1.4058      -0.0019         3.2021        2.3935

@@ -1,0 +1,120 @@
+{
+ "data": {
+  "id": "10.34740/kaggle/ds/6197184",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.34740/kaggle/ds/6197184",
+   "prefix": "10.34740",
+   "suffix": "kaggle/ds/6197184",
+   "identifiers": [],
+   "alternateIdentifiers": [],
+   "creators": [
+    {
+     "name": "Mujtaba Mateen",
+     "affiliation": [],
+     "nameIdentifiers": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "Air Quality and Pollution Assessment"
+    }
+   ],
+   "publisher": "Kaggle",
+   "container": {},
+   "publicationYear": 2024,
+   "subjects": [],
+   "contributors": [],
+   "dates": [],
+   "language": null,
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [],
+   "version": null,
+   "rightsList": [],
+   "descriptions": [],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMzQ3NDAvS0FHR0xFL0RTLzYxOTcxODQ8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5NdWp0YWJhIE1hdGVlbjwvY3JlYXRvck5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkFpciBRdWFsaXR5IGFuZCBQb2xsdXRpb24gQXNzZXNzbWVudDwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5LYWdnbGU8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjQ8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiLz4KICA8c2l6ZXMvPgogIDxmb3JtYXRzLz4KICA8dmVyc2lvbi8+CjwvcmVzb3VyY2U+Cg==",
+   "url": "https://www.kaggle.com/ds/6197184",
+   "contentUrl": null,
+   "metadataVersion": 0,
+   "schemaVersion": null,
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 1,
+   "citationsOverTime": [
+    {
+     "year": "2026",
+     "total": 1
+    }
+   ],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2024-12-04T15:14:55.000Z",
+   "registered": "2024-12-04T15:14:56.000Z",
+   "published": "2024",
+   "updated": "2024-12-04T15:14:56.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "kaggle.kaggle",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "kaggle",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.34740/kaggle/ds/6197184",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": [
+     {
+      "id": "10.1080/1206212x.2026.2732225",
+      "type": "dois"
+     }
+    ]
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}

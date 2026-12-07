@@ -1,0 +1,9 @@
+air_quality: Standard effort, scored on rows held back from training, averaged over 3 splits.
+
+             seconds  test_r2  test_rmse  test_mae  baseline_r2  baseline_rmse  baseline_mae  test_accuracy  test_f1  test_logloss  test_auc  baseline_accuracy  baseline_f1  baseline_logloss  baseline_auc
+target                                                                                                                                                                                                      
+Air Quality  13.8269      NaN        NaN       NaN          NaN            NaN           NaN         0.9563   0.9329        0.1204    0.9945                0.4       0.1429            1.2799           0.5
+NO2           7.1128   0.6262     5.4992    4.4876      -0.0023         9.0065        7.1134            NaN      NaN           NaN       NaN                NaN          NaN               NaN           NaN
+PM2.5        14.7101   0.9663     4.2873    2.9493      -0.0010        23.3705       16.1309            NaN      NaN           NaN       NaN                NaN          NaN               NaN           NaN
+SO2           6.1003   0.5354     4.5903    3.2917      -0.0004         6.7363        5.2702            NaN      NaN           NaN       NaN                NaN          NaN               NaN           NaN
+Temperature   6.3967   0.5605     4.4979    3.4562      -0.0005         6.7894        5.4325            NaN      NaN           NaN       NaN                NaN          NaN               NaN           NaN

@@ -1,0 +1,5 @@
+concrete: Standard effort, scored on rows held back from training, averaged over 3 splits.
+
+          seconds  test_r2  test_rmse  test_mae  baseline_r2  baseline_rmse  baseline_mae
+target                                                                                   
+strength   6.9144   0.8946     5.8336    4.1668      -0.0188        18.1673       14.2887

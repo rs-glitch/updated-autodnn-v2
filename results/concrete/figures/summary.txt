@@ -1,0 +1,4 @@
+PCA: the first two components hold 47% of the variation.
+strength: R² 0.898 (likely 0.866 to 0.918); split group; models {"net": 0.5, "forest": 0.5}
+  largest mean |SHAP|: age 7.59, cement 6.88, water 4.33, blast_furnace_slag 3.48
+  note: Many rows are the same case measured again, differing only in age (428 cases in 1,030 rows). Each case was kept on one side of the test, so the score is for cases the model has never met.
